@@ -159,3 +159,10 @@ end
 
 appraise "vanilla" do
 end
+
+appraise "perf" do
+  # Performance regression guards, for .github/workflows/perf.yml
+  # (Duel requires Ruby 3.4 or later)
+  eval_gemfile "modular/duel.gemfile"
+  eval_gemfile "modular/x_std_libs.gemfile"
+end

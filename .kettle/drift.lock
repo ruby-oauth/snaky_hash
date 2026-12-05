@@ -3,8 +3,8 @@
     {
       "file": ".rubocop.yml",
       "lines": [
-        20,
-        51
+        25,
+        56
       ]
     }
   ],
@@ -12,8 +12,8 @@
     {
       "file": ".rubocop.yml",
       "lines": [
-        21,
-        52
+        26,
+        57
       ]
     }
   ],
@@ -21,21 +21,13 @@
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
-        116,
+        111,
         121,
         126,
         131,
         136,
-        141
-      ]
-    }
-  ],
-  "- ruby: \"ruby\"\nappraisal: \"current\"": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        41,
-        47
+        141,
+        146
       ]
     }
   ],
@@ -48,15 +40,33 @@
       ]
     }
   ],
+  "We welcome both individual and corporate sponsors! We also offer a\nwide array of funding channels to account for your preferences.": [
+    {
+      "file": "README.md",
+      "lines": [
+        207,
+        222
+      ]
+    }
+  ],
+  "While ruby-oauth tools are free software and will always be, the project would benefit immensely from some funding.\nRaising a monthly budget of... \"dollars\" would make the project more sustainable.": [
+    {
+      "file": "README.md",
+      "lines": [
+        204,
+        219
+      ]
+    }
+  ],
   "action: keep_both\nreason: \"The gemspec supports the full Hashie compatibility range; this appraisal narrows testing to the legacy release line.\"": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
-        119,
         124,
         129,
         134,
-        139
+        139,
+        144
       ]
     }
   ],
@@ -69,21 +79,12 @@
       ]
     }
   ],
-  "exec_cmd: \"kettle-test\"\nrubygems: latest": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        44,
-        50
-      ]
-    }
-  ],
   "out != \"\" { print > out }\n' \"$bundle\"": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        95,
-        124
+        91,
+        120
       ]
     }
   ],
@@ -91,20 +92,29 @@
     {
       "file": ".structuredmerge/kettle-jem.yml",
       "lines": [
-        120,
         125,
         130,
         135,
-        140
+        140,
+        145
       ]
     }
   ],
   "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        103,
-        127
+        99,
+        123
+      ]
+    }
+  ],
+  "wide array of funding channels to account for your preferences.\nCurrently, [Open Collective][🖇osc] is our preferred funding platform.": [
+    {
+      "file": "README.md",
+      "lines": [
+        208,
+        223
       ]
     }
   ]

@@ -8,3 +8,5 @@ Choose the option that best fits your use case:
 ## Copyright Notice
 
 - Copyright (c) 2022, 2025-2026 Peter H. Boling
+- Copyright (c) 2026 Leo Arnold
+- Copyright (c) 2026 Lucas Arantes
