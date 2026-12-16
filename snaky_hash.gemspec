@@ -27,8 +27,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Peter H. Boling", "Lucas Arantes", "Leo Arnold"]
   spec.email = ["floss@galtzo.com"]
 
-  spec.summary = "🔮 A very snaky hash"
-  spec.description = "🔮 A Hashie::Mash joint to make #snakelife better"
+  spec.summary = "🐍 A very snaky hash"
+  spec.description = "🐍 A Hashie::Mash joint to make #snakelife better"
   spec.homepage = "https://github.com/ruby-oauth/snaky_hash"
   spec.licenses = ["MIT"]
   spec.required_ruby_version = ">= 2.2.0"

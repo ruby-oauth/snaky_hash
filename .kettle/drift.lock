@@ -40,24 +40,6 @@
       ]
     }
   ],
-  "We welcome both individual and corporate sponsors! We also offer a\nwide array of funding channels to account for your preferences.": [
-    {
-      "file": "README.md",
-      "lines": [
-        206,
-        221
-      ]
-    }
-  ],
-  "While ruby-oauth tools are free software and will always be, the project would benefit immensely from some funding.\nRaising a monthly budget of... \"dollars\" would make the project more sustainable.": [
-    {
-      "file": "README.md",
-      "lines": [
-        203,
-        218
-      ]
-    }
-  ],
   "action: keep_both\nreason: \"The gemspec supports the full Hashie compatibility range; this appraisal narrows testing to the legacy release line.\"": [
     {
       "file": ".structuredmerge/kettle-jem.yml",
@@ -106,15 +88,6 @@
       "lines": [
         99,
         123
-      ]
-    }
-  ],
-  "wide array of funding channels to account for your preferences.\nCurrently, [Open Collective][🖇osc] is our preferred funding platform.": [
-    {
-      "file": "README.md",
-      "lines": [
-        207,
-        222
       ]
     }
   ]
