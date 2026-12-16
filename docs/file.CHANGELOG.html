@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>
   File: CHANGELOG
   
     &mdash; Documentation by YARD 0.9.44
   
 </title>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) {}
+  })();
+</script>
 
   <link rel="stylesheet" href="css/style.css" type="text/css">
 
   <link rel="stylesheet" href="css/common.css" type="text/css">
+
+  <link rel="stylesheet" href="css/yard_galtzo.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "CHANGELOG";
@@ -24,26 +37,88 @@
 
   <script type="text/javascript" charset="utf-8" src="js/app.js"></script>
 
+  <script type="text/javascript" charset="utf-8" src="js/yard_galtzo.js"></script>
+
 
   </head>
-  <body>
+  <body class="yard-galtzo-page">
     <div id="main_progress" aria-hidden="true"></div>
 
-    <div class="nav_wrap">
-      <iframe id="nav" src="file_list.html?1"></iframe>
-      <div id="resizer"></div>
-    </div>
+    <header class="yard-galtzo-header" role="banner">
+  <div class="yard-galtzo-header-bar">
+    <a class="yard-galtzo-wordmark" href="https://galtzo.com">
+      <span class="yard-galtzo-wordmark-mark" aria-hidden="true">G</span>
+      <span>Galtzo FLOSS</span>
+    </a>
 
-    <div id="main" tabindex="-1">
-      <div id="header">
-        <div id="menu">
+    <button type="button" class="yard-galtzo-menu-toggle" aria-expanded="false" aria-controls="yard-galtzo-menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="yard-galtzo-icon-open" d="M4 7h16M4 12h16M4 17h16"/><path class="yard-galtzo-icon-close" d="M6 6l12 12M18 6L6 18"/></g></svg>
+    </button>
+
+    <div class="yard-galtzo-menu" id="yard-galtzo-menu">
+      <nav class="yard-galtzo-nav" aria-label="Galtzo navigation">
+        
+          <a
+            href="https://galtzo.com"
+            class=""
+            
+          >Galtzo</a>
+        
+          <a
+            href="index.html"
+            class="is-active"
+            aria-current="page"
+          >Docs</a>
+        
+          <a
+            href="https://github.com/galtzo-floss"
+            class=""
+            
+          >GitHub</a>
+        
+          <a
+            href="https://rubygems.org/profiles/pboling"
+            class=""
+            
+          >RubyGems</a>
+        
+          <a
+            href="https://discord.gg/3qme4XHNKN"
+            class=""
+            
+          >Discord</a>
+        
+      </nav>
+
+      <div class="yard-galtzo-theme-switch" role="group" aria-label="Color theme">
+        <button type="button" class="yard-galtzo-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </div>
+
+  
+  
+</header>
+
+
+    <div class="yard-galtzo-workspace">
+      <div class="nav_wrap">
+        <iframe id="nav" title="Documentation navigation" src="file_list.html?1"></iframe>
+        <div id="resizer"></div>
+      </div>
+
+      <div id="main" tabindex="-1">
+        <div id="header">
+          <div id="menu">
   
     <a href="_index.html">Index</a> &raquo; 
     <span class="title">File: CHANGELOG</span>
   
 </div>
 
-        <div id="search">
+          <div id="search">
   
     <a class="full_list_link" id="class_list_link"
         href="class_list.html">
@@ -56,10 +131,10 @@
     </a>
   
 </div>
-        <div class="clear"></div>
-      </div>
+          <div class="clear"></div>
+        </div>
 
-      <div id="content"><div id='filecontents'><h1 id="changelog">Changelog</h1>
+        <div id="content"><div id='filecontents'><h1 id="changelog">Changelog</h1>
 
 <p><a href="https://semver.org/spec/v2.0.0.html"><img src="https://img.shields.io/badge/semver-2.0.0-FFDD67.svg?style=flat" alt="SemVer 2.0.0"></a> <a href="https://keepachangelog.com/en/1.0.0/"><img src="https://img.shields.io/badge/keep--a--changelog-1.0.0-FFDD67.svg?style=flat" alt="Keep-A-Changelog 1.0.0"></a></p>
 
@@ -70,7 +145,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +159,140 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="2010---2026-12-16">
+<a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...v2.0.10">2.0.10</a> - 2026-12-16</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.10">v2.0.10</a>
+</li>
+  <li>COVERAGE: 100.00% – 133/133 lines in 7 files</li>
+  <li>BRANCH COVERAGE: 100.00% – 38/38 branches in 7 files</li>
+  <li>100.00% documented</li>
+</ul>
+
+<h3 id="added-1">Added</h3>
+
+<ul>
+  <li>
+    <p>Allow hashie v6 (<code>&gt;= 0.1.0, &lt; 7</code>), and test the <code>current</code> appraisal against it.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261025-001 - Duel performance regression guards: the<br>
+Perf workflow compares each pull request, each push to main, and, on a<br>
+schedule, the last release, and <code>rake duel</code> compares local changes, with<br>
+the benchmarks in <code>duel/</code>.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261206-002 - New optional <code>templates.include</code> / <code>templates.exclude</code> config keys layer durable per-project deviations over the template profile’s default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (<code>exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]</code>) without the profile sync restoring them.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261214-001 - Templating now adds new template defaults to <code>patterns</code> and <code>license_eye.dependency_licenses</code> in <code>.structuredmerge/kettle-jem.yml</code>, keeps project-added items, and drops only items the template itself removed (tracked under <code>config_defaults</code> in <code>.structuredmerge/kettle-jem.lock</code>). Empty <code>.github/FUNDING.yml</code> platform values (<code>open_collective</code>, <code>ko_fi</code>, <code>liberapay</code>, <code>buy_me_a_coffee</code>) are filled from configured funding values; existing values are never overwritten.</p>
+  </li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 85 project files since the last release:
+    <ul>
+      <li>code and tests (2)</li>
+      <li>configuration (2)</li>
+      <li>dependencies (37)</li>
+      <li>documentation (3)</li>
+      <li>other (16)</li>
+      <li>workflows (25)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-003 - Moved README Corporate Sponsorship<br>
+into its own un-gated <code>## 🏢 Corporate Sponsorship</code> section so non-MIT<br>
+projects also display corporate sponsor cards.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</li>
+  <li>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</li>
+  <li>
+    <p>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</p>
+  </li>
+  <li>kettle-jem-template-20261206-001 - The modular templating Gemfile now admits <code>tree_sitter_language_pack</code> 2.x<br>
+(default requirements <code>"&lt; 3", "&gt;= 1.16.2"</code>, was <code>"~&gt; 1.16", "&gt;= 1.16.2"</code>), so bundles resolve the TSLP 2.0 alef-generated native binding; TSLP 2.0 requires Ruby &gt;= 3.3, so older Rubies keep resolving 1.x.</li>
+  <li>kettle-jem-template-20261207-001 - Documented the changelog and release policy in <code>AGENTS.md</code>: user-facing changes require an <code>## [Unreleased]</code> entry in <code>CHANGELOG.md</code> in the same PR (added via <code>bundle exec kettle-changelog --add-unreleased-entry</code>, the only approved method), purely internal changes need no entry, and no release should be proposed or cut when <code>## [Unreleased]</code> is empty.</li>
+  <li>
+    <p>kettle-jem-template-20261210-003 - Gated <code>.github/workflows/platforms.yml</code> pull requests (macOS and Windows) on branch names (<code>platforms/*</code>, <code>macos/*</code>, <code>windows/*</code>, <code>feature/release*</code>) or <code>Release </code> PR titles — matching JRuby and TruffleRuby workflows — and documented the branch conventions in <code>CONTRIBUTING.md</code>.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.</p>
+  </li>
+  <li>kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>
+    <p>kettle-jem-template-20261204-003 - Replaced safe navigation (<code>spec&amp;.version</code>) in <code>gemfiles/modular/style_local.gemfile</code> with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports <code>Lint/Syntax</code> errors on projects targeting Ruby &lt; 2.3.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261207-002 - Direct-sibling dependency blocks in generated <code>Gemfile</code>s indent the nomono bootstrap consistently with the enclosing <code>if</code> block; previously only its first line inherited indentation and the rest rendered flush-left, producing <code>Layout/IndentationConsistency</code> and <code>Layout/CommentIndentation</code> findings.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261207-003 - Generated <code>gemfiles/modular/templating.gemfile</code> aligns the TSLP requirement branch with the project layout style (indented bodies, aligned <code>else</code>/<code>end</code>, no space inside hash braces).</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261207-004 - Generated <code>gemfiles/modular/style_local.gemfile</code> no longer ends its <code>local_gem_requirements</code> hash with a trailing comma (<code>Style/TrailingCommaInHashLiteral</code>).</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261207-005 - Generated <code>.simplecov</code> uses <code>SimpleCov::Configuration.method_defined?(:cover)</code>, satisfying RuboCop’s <code>Style/ModuleMemberExistenceCheck</code>.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261209-001 - Materialized every Ruby-series bucket and transitive modular gemfile referenced by static modular loaders (<code>gemfiles/modular/x_std_libs.gemfile</code>, <code>gemfiles/modular/rspec.gemfile</code>, <code>gemfiles/modular/runtime_heads.gemfile</code>, etc.), preventing Dependabot <code>dependency_file_not_found</code> errors on static <code>eval_gemfile</code> scans.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261210-001 - Updated <code>.github/workflows/perf.yml</code> to pass HEAD’s exact version-file Ruby (<code>steps.baseline.outputs.head_ruby</code>) to <code>setup-ruby-flash</code>, preventing Duel <code>c.ruby = :version_file</code> mismatches from floating minor caches or <code>mise.toml</code> task lines.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261210-002 - Generated env-switched direct-sibling <code>eval_nomono_gems</code> wiring into <code>Appraisal.root.gemfile</code> (guarded by <code>!respond_to?(:generator_only)</code> so Appraisal2 skips it), allowing Bundler updates on <code>Appraisal.root.gemfile</code> to resolve unreleased sibling gems when <code>&lt;FAMILY&gt;_DEV</code> is set.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-001 - License links in generated <code>LICENSE.md</code> and <code>README.md</code> percent-encode spaces in license file names (e.g. <code>Apache%20Software%20License%202.0.md</code>); raw spaces made the link target an invalid URI and crashed <code>rake yard</code> via <code>yard-relative_markdown_links</code>.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-002 - The generated gemspec packages the RBS signature at <code>sig/&lt;entrypoint_require&gt;.rbs</code>, the path kettle-jem writes it to; gems whose name differs from their entrypoint (e.g. <code>ruby-openid</code> -&gt; <code>openid</code>) no longer silently drop the signature from the package.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-004 - Refresh the appraisal-root lockfile after templating changes direct sibling wiring so release tooling can find the locked nomono bootstrap gem.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-005 - Generated <code>Appraisal.root.gemfile</code> now declares <code>gem "nomono"</code> outside the env-gated direct-sibling block (guarded by <code>!respond_to?(:generator_only)</code> and skipped below Ruby 3.2, nomono’s own floor), so Bundler keeps nomono registry-locked in <code>Appraisal.root.gemfile.lock</code> across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env <code>bundle</code> run dropped it and release bootstrap isolation failed with <code>Cannot isolate Gemfile bootstrap "nomono"</code>.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261212-006 - Generated <code>Appraisal.root.gemfile</code> loads <code>gemfiles/modular/templating.gemfile</code> under plain Bundler (<code>bundle check</code>/<code>install</code>/<code>update</code>) when <code>K_JEM_TEMPLATING=true</code> or <code>STRUCTUREDMERGE_DEV</code> is set, not only inside <code>generator_only</code>, so unreleased StructuredMerge siblings resolve outside Appraisal generation.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261213-001 - <code>.gitignore</code> no longer ignores the main <code>Gemfile.lock</code>: templating removes legacy <code>Gemfile.lock</code>, <code>/Gemfile.lock</code>, and <code>**/Gemfile.lock</code> rules, because the lockfile must be committed.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the <code>ruby-openid</code> gem in <code>ruby-openid2/</code>), passing nomono a <code>subdirs:</code> map, so the family <code>*_DEV</code> variable resolves them locally.</p>
+  </li>
+</ul>
+
 <h2 id="209---2026-10-25">
 <a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.8...v2.0.9">2.0.9</a> - 2026-10-25</h2>
 
@@ -95,14 +304,14 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="added-1">Added</h3>
+<h3 id="added-2">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-001 - READMEs can now display configured<br>
 corporate sponsor logos.</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 16 project files:
@@ -132,7 +341,7 @@ corporate sponsor logos.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="added-2">Added</h3>
+<h3 id="added-3">Added</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-005 - README Support &amp; Community links now<br>
@@ -152,7 +361,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>
@@ -191,7 +400,7 @@ use ClickGems instead of BestGems.</p>
   </li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-003 - StructuredMerge Git diff driver config now<br>
@@ -247,20 +456,20 @@ preserving comments and trailing commas during template updates.</li>
   <li>92.86% documented</li>
 </ul>
 
-<h3 id="added-3">Added</h3>
+<h3 id="added-4">Added</h3>
 
 <ul>
   <li>Added support for JRuby 10.1 and TruffleRuby 34.0.</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>Retemplated generated project metadata, support documentation, CI workflows,<br>
 binstubs, and development dependency floors with <code>kettle-jem</code> v7.0.0.</li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>Corrected RubyGems homepage metadata to point at the gem documentation site.</li>
@@ -285,7 +494,7 @@ future template runs.</p>
   <li>92.86% documented</li>
 </ul>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>Restored <code>docs/CNAME</code> so the generated documentation site keeps its custom domain.</li>
@@ -304,7 +513,7 @@ declarations from generated Appraisal gemfiles.</li>
   <li>92.86% documented</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>Refreshed project scaffolding with the current <code>kettle-jem</code> template, including<br>
@@ -322,7 +531,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="added-4">Added</h3>
+<h3 id="added-5">Added</h3>
 
 <ul>
   <li>Incident Response Plan in IRP.md</li>
@@ -330,13 +539,13 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>kettle-dev &amp; kettle-test dev harnesses</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>Contributor Conenant updated to version 2.1</li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>Specs</li>
@@ -353,7 +562,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="added-5">Added</h3>
+<h3 id="added-6">Added</h3>
 
 <ul>
   <li>
@@ -367,7 +576,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>Clarifying documentation (@pboling)</li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>
@@ -393,7 +602,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="added-6">Added</h3>
+<h3 id="added-7">Added</h3>
 
 <ul>
   <li>Gem is signed by 20-year cert (@pboling)
@@ -424,7 +633,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
 </li>
 </ul>
 
-<h3 id="added-7">Added</h3>
+<h3 id="added-8">Added</h3>
 
 <ul>
   <li>Certificate for signing gem releases (@pboling)</li>
@@ -437,7 +646,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>Checksums for released gems (@pboling)</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>Gem releases are now cryptographically signed (@pboling)</li>
@@ -451,7 +660,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
 </li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>
@@ -463,7 +672,7 @@ end
   </li>
 </ul>
 
-<h3 id="added-8">Added</h3>
+<h3 id="added-9">Added</h3>
 
 <ul>
   <li>
@@ -480,13 +689,13 @@ end
 </li>
 </ul>
 
-<h3 id="added-9">Added</h3>
+<h3 id="added-10">Added</h3>
 
 <ul>
   <li>Missing LICENSE.txt file to release</li>
 </ul>
 
-<h3 id="removed-1">Removed</h3>
+<h3 id="removed-2">Removed</h3>
 
 <ul>
   <li>Accidentally added bundler dependency (vestige of transpec process) is now removed</li>
@@ -500,7 +709,7 @@ end
 </li>
 </ul>
 
-<h3 id="added-10">Added</h3>
+<h3 id="added-11">Added</h3>
 
 <ul>
   <li>Initial release</li>
@@ -508,12 +717,13 @@ end
 
 </div></div>
 
-      <div id="footer">
+        <div id="footer">
   Generated on Tue Jul 14 01:23:34 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
   0.9.44 (ruby-4.0.5).
 </div>
 
+      </div>
     </div>
   </body>
 </html>

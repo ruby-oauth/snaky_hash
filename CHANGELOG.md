@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.10] - 2026-12-16
+
+- TAG: [v2.0.10][2.0.10t]
+- COVERAGE: 100.00% -- 133/133 lines in 7 files
+- BRANCH COVERAGE: 100.00% -- 38/38 branches in 7 files
+- 100.00% documented
+
+### Added
+
 - Allow hashie v6 (`>= 0.1.0, < 7`), and test the `current` appraisal against it.
 
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
@@ -69,8 +88,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -108,8 +125,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [2.0.9] - 2026-10-25
 
@@ -399,7 +414,9 @@ end
 
 - Initial release
 
-[Unreleased]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...HEAD
+[Unreleased]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...HEAD
+[2.0.10]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...v2.0.10
+[2.0.10t]: https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.10
 [2.0.9]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.8...v2.0.9
 [2.0.9t]: https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.9
 [2.0.8]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.7...v2.0.8
