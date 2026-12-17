@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    snaky_hash (2.0.10)
+    snaky_hash (2.0.11)
       hashie (>= 0.1.0, < 7)
       version_gem (~> 1.1, >= 1.1.18)
 
@@ -588,7 +588,7 @@ GEM
       runtime_groups (~> 0.1, >= 0.1.6)
       version_gem (~> 1.1, >= 1.1.17)
     unicode-display_width (2.6.0)
-    version_gem (1.1.18)
+    version_gem (1.1.19)
     webrick (1.9.2)
     yaml-converter (0.2.10)
       hexapdf (>= 1.8, < 2)
@@ -854,7 +854,7 @@ CHECKSUMS
   simplecov-console (0.9.5) sha256=b1108bcfff5f210143e2b8301698c367b01586f20d25a73e95475a5df6fc6ff6
   simplecov-rcov (0.3.7) sha256=372f50bf6df6b6350b7d0c840f2f8bdabe021861a43c26877b747c9ac96139fc
   simplecov_lcov_formatter (0.9.0) sha256=4c1839bb31dcf7a8f7a6474c94ed228aa03b994e9dd5e1965e58b4121b049bed
-  snaky_hash (2.0.10)
+  snaky_hash (2.0.11)
   sorbet-runtime (0.6.13788) sha256=462c4abcc9e0b20d63612cc00f7ca1f4fa8e8ced4091450952d09951e19d5a4a
   stackprof (0.2.28) sha256=4ec2ace02f386012b40ca20ef80c030ad711831f59511da12e83b34efb0f9a04
   standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
@@ -885,7 +885,7 @@ CHECKSUMS
   tty-screen (0.8.2) sha256=c090652115beae764336c28802d633f204fb84da93c6a968aa5d8e319e819b50
   turbo_tests2 (4.0.4) sha256=df5d1178afc467f2b5b91e64ba371fbb9b8bc51afb611bb0f168a27beb89768a
   unicode-display_width (2.6.0) sha256=12279874bba6d5e4d2728cef814b19197dbb10d7a7837a869bab65da943b7f5a
-  version_gem (1.1.18) sha256=d4ae3e6ce2a172c92c3a3c9bc3a38930569b73b51aee762a91c83f9fe7a793b5
+  version_gem (1.1.19) sha256=96fa369547914e69a9174c7dd0eaf5789ef36f8eb74d8df4a002315feeb34cb0
   webrick (1.9.2) sha256=beb4a15fc474defed24a3bda4ffd88a490d517c9e4e6118c3edce59e45864131
   yaml-converter (0.2.10) sha256=4a63ff3b9be2b3552fc22d262e0401650e266493076823adb79d391f713781b0
   yaml-merge (8.0.5) sha256=4e49cb636dbb690912ac3d24b7eeeca9b431701a7fe942e6e03ad1b96c8100f3
