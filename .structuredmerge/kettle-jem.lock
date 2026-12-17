@@ -10,6 +10,9 @@ template_state:
     kettle-jem/template:
     - Appraisal.root.gemfile
     - Gemfile
+    - README.md
+    - Rakefile
+    - duel/boot_duel.rb
     - gemfiles/modular/changelog.gemfile
     - gemfiles/modular/coverage_local.gemfile
     - gemfiles/modular/debug.gemfile
