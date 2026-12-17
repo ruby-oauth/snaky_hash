@@ -145,7 +145,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.11...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -158,6 +158,38 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 <h3 id="fixed">Fixed</h3>
 
 <h3 id="security">Security</h3>
+
+<h2 id="2011---2026-12-17">
+<a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...v2.0.11">2.0.11</a> - 2026-12-17</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.11">v2.0.11</a>
+</li>
+  <li>COVERAGE: 100.00% – 133/133 lines in 7 files</li>
+  <li>BRANCH COVERAGE: 100.00% – 38/38 branches in 7 files</li>
+  <li>100.00% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 13 project files since the last release:
+    <ul>
+      <li>code and tests (1)</li>
+      <li>dependencies (10)</li>
+      <li>documentation (1)</li>
+      <li>other (1)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for <code>full</code>-profile gems (opt out with <code>workflows.duel: false</code>), seeding a starter <code>duel/boot_duel.rb</code> (<code>duel_process</code> using <code>code:</code> for Duel 0.4.0+) when no <code>duel/**/*_duel.rb</code> benchmarks exist yet; existing projects with custom <code>duel_process</code> benchmarks should rename <code>ruby:</code> to <code>code:</code> for Duel 0.4.0.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261216-001 - <code>README.md</code> templating removes a stale duplicate <code>## 🦷 FLOSS Funding</code> section (with its dangling <code>OPENCOLLECTIVE-ORGANIZATIONS:END</code> marker and duplicate <code>[kettle-readme-backers]</code> reference) left by kettle-jem 8.0.0, and separates headings glued to a closing HTML tag so they are recognized.</li>
+  <li>kettle-jem-template-20261217-001 - Copyright notices (<code>LICENSE.md</code> and related files) collapse author name aliases from kettle-jem’s packaged defaults even when this project’s <code>.structuredmerge/kettle-jem.yml</code> predates them, removing duplicate holder lines for the same person.</li>
+</ul>
 
 <h2 id="2010---2026-12-16">
 <a href="https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...v2.0.10">2.0.10</a> - 2026-12-16</h2>
@@ -190,7 +222,7 @@ the benchmarks in <code>duel/</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 85 project files since the last release:
@@ -243,7 +275,7 @@ and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub
 Vulnerability Reporting.</li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>
@@ -311,7 +343,7 @@ Vulnerability Reporting.</li>
 corporate sponsor logos.</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 16 project files:
@@ -361,7 +393,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>
@@ -400,7 +432,7 @@ use ClickGems instead of BestGems.</p>
   </li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-003 - StructuredMerge Git diff driver config now<br>
@@ -462,14 +494,14 @@ preserving comments and trailing commas during template updates.</li>
   <li>Added support for JRuby 10.1 and TruffleRuby 34.0.</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>Retemplated generated project metadata, support documentation, CI workflows,<br>
 binstubs, and development dependency floors with <code>kettle-jem</code> v7.0.0.</li>
 </ul>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>Corrected RubyGems homepage metadata to point at the gem documentation site.</li>
@@ -494,7 +526,7 @@ future template runs.</p>
   <li>92.86% documented</li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>Restored <code>docs/CNAME</code> so the generated documentation site keeps its custom domain.</li>
@@ -513,7 +545,7 @@ declarations from generated Appraisal gemfiles.</li>
   <li>92.86% documented</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>Refreshed project scaffolding with the current <code>kettle-jem</code> template, including<br>
@@ -539,13 +571,13 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>kettle-dev &amp; kettle-test dev harnesses</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>Contributor Conenant updated to version 2.1</li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>Specs</li>
@@ -576,7 +608,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>Clarifying documentation (@pboling)</li>
 </ul>
 
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 
 <ul>
   <li>
@@ -646,7 +678,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
   <li>Checksums for released gems (@pboling)</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>Gem releases are now cryptographically signed (@pboling)</li>
@@ -660,7 +692,7 @@ updated CI workflows, modular gemfiles, and development tooling floors.</li>
 </li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>

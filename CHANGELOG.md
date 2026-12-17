@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.11] - 2026-12-17
+
+- TAG: [v2.0.11][2.0.11t]
+- COVERAGE: 100.00% -- 133/133 lines in 7 files
+- BRANCH COVERAGE: 100.00% -- 38/38 branches in 7 files
+- 100.00% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 13 project files since the last release:
   - code and tests (1)
   - dependencies (10)
@@ -30,16 +47,10 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261216-002 - Duel performance regression guards are now enabled by default for `full`-profile gems (opt out with `workflows.duel: false`), seeding a starter `duel/boot_duel.rb` (`duel_process` using `code:` for Duel 0.4.0+) when no `duel/**/*_duel.rb` benchmarks exist yet; existing projects with custom `duel_process` benchmarks should rename `ruby:` to `code:` for Duel 0.4.0.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261216-001 - `README.md` templating removes a stale duplicate `## 🦷 FLOSS Funding` section (with its dangling `OPENCOLLECTIVE-ORGANIZATIONS:END` marker and duplicate `[kettle-readme-backers]` reference) left by kettle-jem 8.0.0, and separates headings glued to a closing HTML tag so they are recognized.
 - kettle-jem-template-20261217-001 - Copyright notices (`LICENSE.md` and related files) collapse author name aliases from kettle-jem's packaged defaults even when this project's `.structuredmerge/kettle-jem.yml` predates them, removing duplicate holder lines for the same person.
-
-### Security
 
 ## [2.0.10] - 2026-12-16
 
@@ -425,7 +436,9 @@ end
 
 - Initial release
 
-[Unreleased]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...HEAD
+[Unreleased]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.11...HEAD
+[2.0.11]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.10...v2.0.11
+[2.0.11t]: https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.11
 [2.0.10]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.9...v2.0.10
 [2.0.10t]: https://github.com/ruby-oauth/snaky_hash/releases/tag/v2.0.10
 [2.0.9]: https://github.com/ruby-oauth/snaky_hash/compare/v2.0.8...v2.0.9
