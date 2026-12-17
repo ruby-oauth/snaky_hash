@@ -198,6 +198,7 @@ snake.very_fine_hat # => 'cheese'
 ```
 
 </details>
+
 ## 🦷 FLOSS Funding
 
 While ruby-oauth tools are free software and will always be, the project would benefit immensely from some funding.

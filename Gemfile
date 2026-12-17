@@ -87,7 +87,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"version_gem" => ["~> 1.1", ">= 1.1.17"]},
+      requirements: {"version_gem" => ["~> 1.1", ">= 1.1.18"]},
       prefix: "RUBY_OAUTH",
       path_env: "RUBY_OAUTH_DEV",
       root: ["src", "my", "ruby-oauth"],
